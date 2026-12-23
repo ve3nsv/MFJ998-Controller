@@ -6,6 +6,7 @@
 ![Portable](https://img.shields.io/badge/portable-no%20installer-green.svg)
 ![Preview](https://img.shields.io/badge/status-preview-orange.svg)
 [![Downloads](https://img.shields.io/github/downloads/ve3nsv/MFJ998-Controller/total?label=downloads)](../../releases)
+[![Donate](https://img.shields.io/badge/Donate-PayPal-0070ba.svg?logo=paypal&logoColor=white)](https://www.paypal.com/donate/?business=T9PAP9BK4UK7W&no_recurring=0&currency_code=CAD)
 
 See and control your MFJ-998 from your PC over its rear RS-232 port: power, SWR, L and C, antenna, bypass and tuning in one window. One small program, with nothing to install and no internet connection needed.
 
@@ -73,6 +74,12 @@ Developed and tested with **one MFJ-998, firmware 1208**. Other firmware version
 ## Privacy
 
 The app makes no network connections. Settings and optional logs stay on your PC.
+
+## Support the project
+
+The app is free, and donations are optional. If it's useful in your shack, you can support it here:
+
+[![Donate with PayPal](https://img.shields.io/badge/Donate%20with-PayPal-0070ba.svg?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/donate/?business=T9PAP9BK4UK7W&no_recurring=0&currency_code=CAD)
 
 ## Good to know
 
