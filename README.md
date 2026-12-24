@@ -59,7 +59,7 @@ See and control your MFJ-998 from your PC over its rear RS-232 port: power, SWR,
 - An indoor MFJ-998 with its rear RS-232 port set to **4800 baud**
 - A 64-bit Windows PC with a serial port or USB-to-serial adapter
 
-Developed and tested with **one MFJ-998, firmware 1208**. Other firmware versions are untested; reports are welcome.
+Developed and tested with **one MFJ-998, firmware 1208**. The tuner needs **firmware 1031 (2010) or later**: according to MFJ's firmware history, older versions have no remote control. Versions other than 1208 are untested; reports are welcome. The power-on self test shows the version on the tuner's display.
 
 ## Getting started
 
