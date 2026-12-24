@@ -10,7 +10,7 @@
 
 See and control your MFJ-998 from your PC over its rear RS-232 port: power, SWR, L and C, antenna, bypass and tuning in one window. One small program, with nothing to install and no internet connection needed.
 
-**Current version: 0.7.20 (preview)** | [Download](../../releases) | [▶ Watch the demo](https://www.youtube.com/watch?v=zizsLWKifvU) | [Report a problem](../../issues)
+**Current version: 0.7.21 (preview)** | [Download](../../releases) | [▶ Watch the demo](https://www.youtube.com/watch?v=zizsLWKifvU) | [Report a problem](../../issues)
 
 ![MFJ-998 Controller in demo mode](docs/screenshot.png)
 
